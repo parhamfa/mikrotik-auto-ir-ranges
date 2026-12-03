@@ -1,6 +1,6 @@
 {
   "delivery": {
-    "generation": "3f9010b4933d85dc9ecaa3483957d893f8d8d9c6c1d14f806aa322537ea89c1e",
+    "generation": "99baf220bb78ca1607ea984d1b985865b7ba28e59f7433dc9c7ea396b096803c",
     "legacy_compatible": true
   },
   "generator_version": "2.1.0",
@@ -240,7 +240,7 @@
     "The list's accuracy against real traffic has not been measured.",
     "Shared IPs may also serve unrelated foreign services; hosting ASNs are not automatically included."
   ],
-  "observed_at": "2026-12-02T10:46:06Z",
+  "observed_at": "2026-12-03T15:00:18Z",
   "policy_sha512": "1dd184581685bc2cc61456bb0b3d2a4537b5022d86113ae4ab58d103664ec0eca955be091358fec8968bd56551ae6311a5ddd3eb88ea08274caf6bed92106790",
   "provider_dropped_rows": {
     "chabokan": [
@@ -257,10 +257,10 @@
     ]
   },
   "registry": {
-    "records": 776869,
+    "records": 777061,
     "selected_asns": 866,
     "selected_holders": 922,
-    "snapshot_date": "20261201"
+    "snapshot_date": "20261203"
   },
   "reviewed_operator_asns": [
     41227,
@@ -273,67 +273,67 @@
   "scope": "All admitted source ranges, not all possible Iran-related IPs",
   "source_status": {
     "ipdeny_ipv4": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "ipdeny_ipv6": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "nro_delegated": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_arvancloud": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_chabokan": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_derakcloud_ipv4": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_derakcloud_ipv6": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_iranserver": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_mizbancloud": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_paasta": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_parspack": {
-      "last_fresh": "2026-12-01T01:53:07Z",
-      "reason": "download failed after 3 attempts: https://parspack.com/cdnips.txt: HTTP Error 403: Forbidden",
-      "status": "reused"
+      "last_fresh": "2026-12-03T15:00:18Z",
+      "reason": null,
+      "status": "fresh"
     },
     "selected_asn_ipv4": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     },
     "selected_asn_ipv6": {
-      "last_fresh": "2026-12-02T10:46:06Z",
+      "last_fresh": "2026-12-03T15:00:18Z",
       "reason": null,
       "status": "fresh"
     }
@@ -360,8 +360,8 @@
       "url": "https://iptoasn.com/data/ip2asn-v6.tsv.gz"
     },
     "nro_delegated": {
-      "bytes": 57247523,
-      "sha512": "3c3a5ed3e92a6bf07ec994f2585185cc794577a1824a7754c9396ea5f6cb9e117812006ea49f27fd6293861dc041993367f95b760ff8a61162eb0ae00dd9df02",
+      "bytes": 57261170,
+      "sha512": "9c26a39f7ea4174aea899eeb37681bc1f7111fb9d621a5cc8098c39a6f03b936cb678e5395ffa8ea03b7e1157e8db336fd7fcef9fd575fb2034b78f73708eb7b",
       "url": "https://ftp.ripe.net/pub/stats/ripencc/nro-stats/latest/nro-delegated-stats"
     },
     "provider_arvancloud": {
