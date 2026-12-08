@@ -1,6 +1,6 @@
 {
   "delivery": {
-    "generation": "510f3b629aca7c4faeb7e03b534aec5a91789267358b966623ad368983a5274a",
+    "generation": "e1e72c01c85ac0f6bfe840e52cab7070259df1197e74477971f031d1f1f0e74a",
     "legacy_compatible": true
   },
   "generator_version": "2.1.0",
@@ -240,7 +240,7 @@
     "The list's accuracy against real traffic has not been measured.",
     "Shared IPs may also serve unrelated foreign services; hosting ASNs are not automatically included."
   ],
-  "observed_at": "2026-12-06T20:24:50Z",
+  "observed_at": "2026-12-08T01:54:48Z",
   "policy_sha512": "1dd184581685bc2cc61456bb0b3d2a4537b5022d86113ae4ab58d103664ec0eca955be091358fec8968bd56551ae6311a5ddd3eb88ea08274caf6bed92106790",
   "provider_dropped_rows": {
     "chabokan": [
@@ -257,10 +257,10 @@
     ]
   },
   "registry": {
-    "records": 777375,
+    "records": 777380,
     "selected_asns": 865,
     "selected_holders": 922,
-    "snapshot_date": "20261206"
+    "snapshot_date": "20261207"
   },
   "reviewed_operator_asns": [
     41227,
@@ -273,67 +273,67 @@
   "scope": "All admitted source ranges, not all possible Iran-related IPs",
   "source_status": {
     "ipdeny_ipv4": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "ipdeny_ipv6": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "nro_delegated": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_arvancloud": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_chabokan": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_derakcloud_ipv4": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_derakcloud_ipv6": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_iranserver": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_mizbancloud": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_paasta": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "provider_parspack": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "selected_asn_ipv4": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     },
     "selected_asn_ipv6": {
-      "last_fresh": "2026-12-06T20:24:50Z",
+      "last_fresh": "2026-12-08T01:54:48Z",
       "reason": null,
       "status": "fresh"
     }
@@ -360,8 +360,8 @@
       "url": "https://iptoasn.com/data/ip2asn-v6.tsv.gz"
     },
     "nro_delegated": {
-      "bytes": 57283420,
-      "sha512": "64a67371958b6838cba03d6141a1f000f4e97938b55f7ea0b054500344c43a7123e8ffe4694222610c16eabff4ace77e4a5db7cb8ea235d7b9f12805a10c89d0",
+      "bytes": 57283765,
+      "sha512": "001bb5e567f96a004c9a708923a5d4f7e6a1a3939af306bc1008425420518eca96a6a2f8fd8675db239937d9ab2cb4e1bff3a14130a379a62bb826185d35e996",
       "url": "https://ftp.ripe.net/pub/stats/ripencc/nro-stats/latest/nro-delegated-stats"
     },
     "provider_arvancloud": {
