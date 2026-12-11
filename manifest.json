@@ -9,13 +9,13 @@
     "registered_resources": "NRO IR resources and same-holder resources of selected operators",
     "report": "coverage.json"
   },
-  "generated_at": "2026-11-24T22:20:52Z",
+  "generated_at": "2026-12-11T05:48:40Z",
   "generator_version": "2.1.0",
   "ipv4": {
-    "bytes": 29810,
-    "count": 1896,
+    "bytes": 29827,
+    "count": 1897,
     "file": "ir-ipv4.zone",
-    "sha512": "02c3e64bf9e046f0dc05d47c3a2464da23b0c4bfcd4868d894dd8885e61129a123da5381c2f1b9463f745c143c098f0236282b397e14261ebeb3c03c499aea6c"
+    "sha512": "c7ff79db4f52a5dcca76b510e6d37579171210acfb361990bb6095ef03f542825f84f05d3763a2504601a8c395c88560bec11880a51096ab15e102a3bc36381a"
   },
   "ipv6": {
     "bytes": 8835,
@@ -58,8 +58,8 @@
       "url": "https://iptoasn.com/data/ip2asn-v6.tsv.gz"
     },
     "nro_delegated": {
-      "bytes": 57215644,
-      "sha512": "f6b324d87ac5d981decad463a71b35eefc2a6abaee67eccdddd68249e327bc5a3d0116f29802d99c5ee93a1a743c63d168163552b309d06c423e13a3b65da7bb",
+      "bytes": 57298249,
+      "sha512": "19840907f01020f3f6f23f31bf1684760b24b499208b4c90becbff55b7d7080c42c70d69aa38e785aba9a22eea70181b09c1c45d04e11a85be858b1ce3d06fd2",
       "url": "https://ftp.ripe.net/pub/stats/ripencc/nro-stats/latest/nro-delegated-stats"
     },
     "provider_arvancloud": {
@@ -93,13 +93,13 @@
       "url": "https://mizbancloud.com/ips.txt"
     },
     "provider_paasta": {
-      "bytes": 1465,
-      "sha512": "fd5caeed874a2bad31aee49ff07381d00b4700e04f17da949b1d42f1aad8102546eac1e134eaec6c798744ef0c86f637f9c263e636c5350f2c5b413241cdf86c",
+      "bytes": 1482,
+      "sha512": "93f3d681a7aa4d6b125e3e6b865826ddb72fbb5f8dcf402ccfa7e13e6ddbab2d0c429f6c72433b8df73d8b98c2184e1ec071c0580b2761c964366365f08363bf",
       "url": "https://network.paasta.cloud/ips.txt"
     },
     "provider_parspack": {
-      "bytes": 828,
-      "sha512": "200fbcc4cda64f7e2b739bba8f7f05cdf03480278c216b53767b51c46223dc8222aab237ef408c8a712524e836a94396ba76a03a795af4da737595987b74f8f4",
+      "bytes": 845,
+      "sha512": "7f110944fe7aadf65952d07ccac40c71450aed2ebdeaf674cd42f3feceade09932c4839c8893f8db5a21e469de425146adbd453c3c733536b91efeaa55f2db78",
       "url": "https://parspack.com/cdnips.txt"
     }
   }
