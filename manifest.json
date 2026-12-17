@@ -9,13 +9,13 @@
     "registered_resources": "NRO IR resources and same-holder resources of selected operators",
     "report": "coverage.json"
   },
-  "generated_at": "2026-12-16T20:59:58Z",
+  "generated_at": "2026-12-17T17:53:38Z",
   "generator_version": "2.1.0",
   "ipv4": {
-    "bytes": 29843,
-    "count": 1898,
+    "bytes": 29857,
+    "count": 1899,
     "file": "ir-ipv4.zone",
-    "sha512": "e8ce23a28a1b505f783449c7f9c708968a688948e1a799ddb9c8a3e582c3a946b7be52df14db0c39fc405ab0b872bfaa483e7e114b093079b1b79c16f80ec2bb"
+    "sha512": "a09eb165d8194f1c629dc5c69bcf3bd7e6a9c38bc43fc82b8c99199d3df2ed046125d083d8d3585ba14b71ed271e1b999ea3bc9a0ba651ab67c5056041d81548"
   },
   "ipv6": {
     "bytes": 8850,
@@ -58,8 +58,8 @@
       "url": "https://iptoasn.com/data/ip2asn-v6.tsv.gz"
     },
     "nro_delegated": {
-      "bytes": 57388781,
-      "sha512": "aad1d0214c51a21a7a7c13f153bfe69a0221e229bc6810741718f3d610d41b17003173117d5e5899a11f48c94729913eec6109483c83bd3170827beb3d9be13a",
+      "bytes": 57400083,
+      "sha512": "0407b052a63f37663956fb9e517ecd5ddc173722640693838e4f723942391a079958dc000e59abfdd0a1e94072104a1fe59b9ce38a6672efda1bfaed83974ffa",
       "url": "https://ftp.ripe.net/pub/stats/ripencc/nro-stats/latest/nro-delegated-stats"
     },
     "provider_arvancloud": {
