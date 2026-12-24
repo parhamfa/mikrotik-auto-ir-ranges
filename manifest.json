@@ -9,31 +9,31 @@
     "registered_resources": "NRO IR resources and same-holder resources of selected operators",
     "report": "coverage.json"
   },
-  "generated_at": "2026-12-22T19:14:49Z",
+  "generated_at": "2026-12-24T18:41:22Z",
   "generator_version": "2.1.0",
   "ipv4": {
-    "bytes": 29889,
-    "count": 1901,
+    "bytes": 29948,
+    "count": 1905,
     "file": "ir-ipv4.zone",
-    "sha512": "a23be80f0b247c5355bd2b2e73e6ebccc88680e34ea5d3bad4e530ba97419e3c6193eda0e39e0d467a075574a0d8f62570f602ff3cdd1339ac6aada71d74a427"
+    "sha512": "d6176f1d02b6cecf1b4913a2d2751a91785211052870b140ed4fc3026bbb4f77e1e0f8d5201a4fd0644838140e33f818e4b223adc682bbd1ffd5fcecb96b81f4"
   },
   "ipv6": {
-    "bytes": 8850,
-    "count": 589,
+    "bytes": 8887,
+    "count": 591,
     "file": "ir-ipv6.zone",
-    "sha512": "c367c5cc20a15cf7fbd4eaa3bce4812d7bae01e401ab85d83ac3bab380e9e3340a9b3e6e5134c731e7a153f50e33f93f346c51913cdd3d976f8e111af2f6a710"
+    "sha512": "d360d3aa6bd95d7eaced7ea4c2c5492cd4b94a895dc7676b7d8fe7487dc19f6ecb802b7d37abf845f3859b263085bc31182c932307be9a5c66db859de6aeed7c"
   },
   "schema": 1,
   "source_stats": {
     "ipv4": {
       "ipdeny_cidrs": 1972,
-      "iptoasn_selected_asns": 573,
-      "iptoasn_selected_ranges": 4951
+      "iptoasn_selected_asns": 582,
+      "iptoasn_selected_ranges": 4919
     },
     "ipv6": {
       "ipdeny_cidrs": 575,
-      "iptoasn_selected_asns": 137,
-      "iptoasn_selected_ranges": 458
+      "iptoasn_selected_asns": 143,
+      "iptoasn_selected_ranges": 481
     }
   },
   "sources": {
@@ -48,18 +48,18 @@
       "url": "https://www.ipdeny.com/ipv6/ipaddresses/blocks/ir.zone"
     },
     "iptoasn_ipv4": {
-      "bytes": 8697031,
-      "sha512": "cab9f0f27dd7019a11e7feeea6913f7353710d4acb7280e067b11a29fb435665a5cd4d229983463d511fbe7ee256248eb4e4125ec5e2530eb4234af67020f2fb",
+      "bytes": 8771727,
+      "sha512": "0c8d9a97c04bce686f05f4a12cbe9027d71b2415ec5856782079714bcfc1c138659202a14a02012bcde9c3f25daf381b8b54fff04b34264d9070de3e8696aba2",
       "url": "https://iptoasn.com/data/ip2asn-v4.tsv.gz"
     },
     "iptoasn_ipv6": {
-      "bytes": 2258661,
-      "sha512": "556dfb58ca3822593485d5621fd810a2634cc8d5e3cceef8e8318c860808443616e219f0046ad1468ab7e7c9520da18a3abf094be7bcae6f298a7cca7be2e7ba",
+      "bytes": 2306844,
+      "sha512": "b3127bd6c958bb5f9d2b3d8e484b2ddd9f2d771ebe38ca6a9c406cc597834f2deee5dd051ff79dca159f17e102042c5868e69672bb5c8e20a9712dd3d2780b5e",
       "url": "https://iptoasn.com/data/ip2asn-v6.tsv.gz"
     },
     "nro_delegated": {
-      "bytes": 57417524,
-      "sha512": "199596f81beeaa06b59d0a43dd7301332ed8f924de7944f3954bded6bff1c9e7a8b5143ef9aa5bad6391e7015817813d80c39a3f8c01304f30ad4e972f51af68",
+      "bytes": 57434250,
+      "sha512": "3f53853e980a4cba7a29553e0fc069c6733841bb1960f2dd7c1ed66bf331d4e3cb349138a2e541fd9a51b6d9f1a00908f1ead33758fd63494458d81785cfbad0",
       "url": "https://ftp.ripe.net/pub/stats/ripencc/nro-stats/latest/nro-delegated-stats"
     },
     "provider_arvancloud": {
